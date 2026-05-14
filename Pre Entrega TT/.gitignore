@@ -1,0 +1,18 @@
+# Compilados de Java
+*.class
+
+# Archivos de log
+*.log
+
+# Directorios de compilación
+/bin/
+
+# Librerías compiladas
+*.lib
+
+# Configuración de IDEs
+/.vscode/
+
+
+
+
